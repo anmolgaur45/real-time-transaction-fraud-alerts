@@ -1,0 +1,4 @@
+# Test and lint dependencies (CI uses Python 3.11, matching the containers).
+# Runtime ML deps for the modules under test come from ml_model/requirements.txt.
+pytest==8.2.2
+ruff==0.4.10

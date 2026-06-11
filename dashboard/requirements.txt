@@ -1,0 +1,4 @@
+streamlit==1.35.0
+kafka-python==2.0.2
+pandas==2.2.2
+plotly==5.22.0

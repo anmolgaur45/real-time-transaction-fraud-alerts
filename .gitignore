@@ -1,0 +1,30 @@
+# Runtime artifacts (Spark checkpoints, fraud logs, user profiles)
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local docs / submission material
+*.docx
+Capstone_Project_Plan.md
+
+# Never commit
+CLAUDE.md
+.claude/
+plan.md
+PLAN.md
